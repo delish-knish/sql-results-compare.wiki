@@ -1,0 +1,1 @@
+Description of tables and columns in the SqlResultsCompare database.
