@@ -9,6 +9,8 @@ sqlresultscompare [-c category]
     [-i]
 
 ## Arguments
+### --help
+Prints all arguments along with their descriptions.
 ### -c category
 Specifies the category of comparisons that will be executed. Enables the execution of a group of many comparisons at once.
 ### -s subcategory
