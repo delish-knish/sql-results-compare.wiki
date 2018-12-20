@@ -5,4 +5,6 @@
 1. Navigate to the Release dir (\sql-results-compare\SqlResultsCompare\bin\Release)
 1. Review the SqlResultsCompare.exe.config file and make any necessary changes. Pay special attention to DBConnectionString, CompareExePath, and DefaultBCPServerName.
 1. Run the application from a command prompt with the -i option to deploy the SqlResultsCompare database that contains the objects necessary to execute remote queries and create the comparison output files (e.g. \sql-results-compare\SqlResultsCompare\bin\Release\SqlResultsCompare.exe -i).
+
+**There have been some reports of the database installer failing with the message "Could not deploy package." If you encounter this error, an alternative way to deploy the database is to publish it directly from Visual Studio.
  
